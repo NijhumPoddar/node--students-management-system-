@@ -1,0 +1,9 @@
+{
+  "name": "student-record-node",
+  "version": "1.0.0",
+  "description": "Node.js mini project using http and fs modules",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
